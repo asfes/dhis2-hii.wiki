@@ -1,0 +1,3 @@
+To add a new sanitary complex, simply select it the Organization Unit Tree and click the button "Add new Sanitary Complex". A new page will open where you will be able to add the basic information of the complex.
+
+To modify/add new information to this complex, click the icon in the top right corner of the box. Add the new information and then click the button "send". To cancel the edition, click again to the top right icon.

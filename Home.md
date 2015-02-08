@@ -1,6 +1,6 @@
 Welcome to the dhis2-hii wiki!
 
-If you have problems to ue the app, please follow our user manual:
+If you have problems using the app, please follow our user manual:
 
 * [0 - Considerations](https://github.com/asfes/dhis2-hii/wiki/0.-Considerations)
 * [1 - Installation](https://github.com/asfes/dhis2-hii/wiki/1.-Installation)

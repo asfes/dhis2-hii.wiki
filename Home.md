@@ -18,7 +18,7 @@ If you want to contribute and understand the code, follow this implementation gu
 * Programming enviorment and technologies
 * Code structure
 * DHIS2 metadata
-* Adding code and methodologies
+* Contributing
 
 
 

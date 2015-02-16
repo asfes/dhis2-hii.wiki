@@ -16,7 +16,7 @@ If you want a quick tutorial for using this app, please follow the user manual:
 If you want to contribute and understand the code, follow this implementation guide:
 
 * [8 - Programming environment and technologies](https://github.com/asfes/dhis2-hii/wiki/08.-Programming-environment-and-technologies)
-* [9 - Code Structure](https://github.com/asfes/dhis2-hii/wiki/09.-Code-structure)Code structure
+* [9 - Code Structure](https://github.com/asfes/dhis2-hii/wiki/09.-Code-structure)
 * [10 - DHIS2 metadata](https://github.com/asfes/dhis2-hii/wiki/10.-DHIS2-metadata)
 * [11 - Contributing](https://github.com/asfes/dhis2-hii/wiki/11.-Contributing)
 

@@ -1,6 +1,6 @@
 Welcome to the dhis2-hii wiki!
 
-DHIS2-hii (Health Infrastructures Inventory) is an app for a DHIS2 system for the managment and analisys of the state of health infrastructures. It requires a working DHIS2 enviroment and it is easilly installed as an external app. The main purpose of this app is giving the user a graphic and intuitive way to manage the state of the infrastructures, with minium configurations and setups.
+DHIS2-hii (Health Infrastructures Inventory) is an app for a DHIS2 system for the management and analysis of the state of health infrastructures. It requires a working DHIS2 environment and it is easily installed as an external app. The main purpose of this app is giving the user a graphic and intuitive way to manage the state of the infrastructures, with minimum configurations and setups.
 
 If you want a quick tutorial for using this app, please follow the user manual:
 
